@@ -4,6 +4,5 @@ ImagineTech's initial informal User Stories (before being put into a finalized p
 - Pictures and Videos
 - Private Chat
 - Appealing visuals
-- Easily accessible aid/help platform
-- 
+- Easily accessible aid/help platform 
 
