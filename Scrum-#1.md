@@ -1,0 +1,1 @@
+Our Objectives for this Scrum include:
