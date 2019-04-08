@@ -1,6 +1,7 @@
 # ImagineSpace
 ## By ImagineTech Co.
 
+### FULL USER STORIES BELOW
 ### ImagineTech's initial informal User Stories (before being put into a finalized product and further analysis):
 
 Customizable UI (Username, Profile Pic, etc.)
