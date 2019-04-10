@@ -61,4 +61,5 @@ Google sign-in via firebase
 7. As a Luddite, I need an easily accessible aid/help platform so that my questions and uncertainties can be addressed and dealt with
 8. As a mobile phone user, I need mobile capability so that the website remains aesthetically pleasing and accessible to me even when I am not on my computer
 
+###Our Projected Burndown Chart
 ![](https://user-images.githubusercontent.com/43788078/55885209-85784b80-5b77-11e9-8be9-2c83ebba5bd7.png)
