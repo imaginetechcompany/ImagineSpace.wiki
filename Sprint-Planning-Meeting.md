@@ -46,7 +46,7 @@ Google sign-in via firebase
 
 
 
-## Formal user stories:
+## Formal user stories/SPRINT BACKLOG:
 
 1. As a creative mind, I need a customizable UI so that I am able to express myself through my page and my information.
 2. As a visual communicator, I need picture and video sharing capability so that I am better able to connect and relate with other people through a visual medium
