@@ -9,4 +9,4 @@
 
 ### After completing the scrum:
 
-![](https://user-images.githubusercontent.com/43788078/55885503-10f1dc80-5b78-11e9-9bb3-3f87b31fcc84.png)
+![](https://user-images.githubusercontent.com/43788078/55886282-6bd80380-5b79-11e9-9f37-b1f67022c496.png)
