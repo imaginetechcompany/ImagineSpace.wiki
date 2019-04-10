@@ -1,7 +1,5 @@
 ## Our Objectives for this Scrum include:
 
-* Ensure that wiki is updated
-* Install Main Menu
 * Refine Layout 
 * Mobile Compatibility
 
