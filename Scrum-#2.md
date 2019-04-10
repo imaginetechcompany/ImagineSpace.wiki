@@ -7,4 +7,10 @@
 
 ## Progress:
 
+We were able to make good progress since our last scrum. We achieved/made significant progress on both of our objectives from the previous class. Adam was able to add a nice background and gradient cover 
+
+## Who does what?:
+
+Adam will continue with his work on the layout by refining the appearance of the tweets and the overall webpage layout. Jinoo will create the Help/FAQ page
+
 ## Blocking Issues:
