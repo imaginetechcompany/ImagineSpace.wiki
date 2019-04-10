@@ -1,6 +1,10 @@
 # ImagineSpace
 ## By ImagineTech Co.
 
+### Our Roles
+**Product Owner - Adam Manji**
+**Scrum Master - Jinoo Kim**
+
 ### FULL USER STORIES BELOW
 ### ImagineTech's initial informal User Stories (before being put into a finalized product and further analysis):
 
@@ -56,3 +60,4 @@ Google sign-in via firebase
 6. As a technologically unexperienced individual, I need an easy to use platform which supports my use so that I can experience the platform without difficulty.
 7. As a Luddite, I need an easily accessible aid/help platform so that my questions and uncertainties can be addressed and dealt with
 8. As a mobile phone user, I need mobile capability so that the website remains aesthetically pleasing and accessible to me even when I am not on my computer
+
