@@ -1,8 +1,9 @@
 ## Our Objectives for this Scrum include:
 
 * Refine Layout
-* Mobile Capability
-*  
+* Nav Bar
+* Picture Sharing
+* Help & About Page
 
 ## Progress:
 
