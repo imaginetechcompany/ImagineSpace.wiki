@@ -62,4 +62,4 @@ Google sign-in via firebase
 8. As a mobile phone user, I need mobile capability so that the website remains aesthetically pleasing and accessible to me even when I am not on my computer
 
 ### Our Projected Burndown Chart
-![](https://user-images.githubusercontent.com/43788078/55885209-85784b80-5b77-11e9-8be9-2c83ebba5bd7.png)
+![](https://user-images.githubusercontent.com/43788078/56222204-a0e0cc00-6039-11e9-9f81-c7d34ce20cc7.png)
