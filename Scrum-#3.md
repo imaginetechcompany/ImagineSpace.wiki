@@ -5,10 +5,12 @@
 ![](https://user-images.githubusercontent.com/43788078/56221343-18156080-6038-11e9-975f-1815c53b758c.jpg)
 
 ## Progress:
+Since the previous scrum, Adam was able to add picture and video sharing capability as well as a customizable UI. Jinoo was able to complete the Help/FAQ Page. These were three important user stories that we were able to achieve.
 
 
 ## Who does what?:
 
 
 ## Blocking Issues:
+We continue to experience problems with achieving mobile capability. Additionally, Jinoo was not present for this scrum.
 
