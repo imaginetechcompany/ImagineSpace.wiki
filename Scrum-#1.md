@@ -7,4 +7,4 @@
 
 ### After completing the scrum:
 
-![](https://user-images.githubusercontent.com/43788078/55886282-6bd80380-5b79-11e9-9f37-b1f67022c496.png)
+![](https://user-images.githubusercontent.com/43788078/56222366-e4d3d100-6039-11e9-8e9b-699b8948efed.png)
