@@ -13,3 +13,4 @@ As Jinoo was not present, Adam decided to work on an objective not initially in 
 ## Blocking Issues:
 We continue to experience problems with achieving mobile capability. Additionally, Jinoo was not present for this scrum.
 
+
