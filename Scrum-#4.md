@@ -1,15 +1,16 @@
 ## Our Objectives for this Scrum include:
 
-* Polls
+* Searching for user's UI by username
+* Updating all Github wiki
+* Making Help and About pages more visually appealing/functional
 
 ![](https://user-images.githubusercontent.com/43788078/56221675-b1447700-6038-11e9-9950-c32abc20e22b.jpg)
 
 ## Progress:
-Since the previous scrum, Adam was able to add picture and video sharing capability as well as a customizable UI. Jinoo was able to complete the Help/FAQ Page. These were three important user stories that we were able to achieve.
+Since the previous scrum, Jinoo was able to complete the majority of the About page and edited the layout on the Help/FAQ page. Adam perfected the polls during the last scrum and increased our interface's usability by adding "time ago" tags for each tweet. 
 
 ## Who does what?:
-As Jinoo was not present, Adam decided to work on an objective not initially in our Sprint Backlog: Adam worked on creating polls for our social media, a powerful crowd-sourcing tool for our social media.
+Jinoo will ensure that all of the GitHub entries are updated and make the Help and About pages look better and add images to them to make the hyperlinks more functional. Adam will allow a user to find other users' information (profile pic, username etc.) by searching their username.
 
 ## Blocking Issues:
-We continue to experience problems with achieving mobile capability. Additionally, Jinoo was not present for this scrum.
-
+We continue to experience problems with achieving mobile capability. Jinoo is back, however, and we are well ahead of schedule for our user stories
