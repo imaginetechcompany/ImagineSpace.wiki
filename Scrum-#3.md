@@ -9,7 +9,7 @@ Since the previous scrum, Adam was able to add picture and video sharing capabil
 
 
 ## Who does what?:
-
+As Jinoo was not present, Adam decided to work on an objective not initially in our Sprint Backlog: Adam worked on creating polls for our social media. A powerful crowd-sourcing tool for our social media.
 
 ## Blocking Issues:
 We continue to experience problems with achieving mobile capability. Additionally, Jinoo was not present for this scrum.
