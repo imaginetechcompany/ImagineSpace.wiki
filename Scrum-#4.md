@@ -2,8 +2,6 @@
 
 * Polls
 
-![](https://user-images.githubusercontent.com/43788078/56223309-7e4fb280-603b-11e9-8a19-c932382be13e.png)![]
-
 ## Progress:
 Since the previous scrum, Adam was able to add picture and video sharing capability as well as a customizable UI. Jinoo was able to complete the Help/FAQ Page. These were three important user stories that we were able to achieve.
 
