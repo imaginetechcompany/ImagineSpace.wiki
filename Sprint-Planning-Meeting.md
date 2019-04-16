@@ -54,7 +54,7 @@ Google sign-in via firebase
 
 1. As a creative mind, I need a customizable UI so that I am able to express myself through my page and my information.
 2. As a visual communicator, I need picture and video sharing capability so that I am better able to connect and relate with other people through a visual medium
-3. As a Google Suite user, I need a Google sign in so that I can easily manage my accounts and connect to the platform with ease.
+3. As a Google Suite/Facebook user, I need a Google/Facebook sign in so that I can easily manage my accounts and connect to the platform with ease.
 4. As a young and technologically-proficient professional in the modern day workplace, I need a private chat function so that I can communicate with fellow colleagues about sensitive workplace material, while also maintaining private conversations with family & friends
 5. As a potential client I need appealing visuals so that I will gravitate towards a website with a clean, modern interface and be more likely to use the website with these visuals
 6. As a technologically unexperienced individual, I need an easy to use platform which supports my use so that I can experience the platform without difficulty.
