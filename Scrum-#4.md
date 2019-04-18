@@ -13,4 +13,4 @@ Since the previous scrum, Jinoo was able to complete the majority of the About p
 Jinoo will ensure that all of the GitHub entries are updated and make the Help and About pages look better and add images to them to make the hyperlinks more functional. Adam will allow a user to find other users' information (profile pic, username etc.) by searching their username.
 
 ## Blocking Issues:
-We continue to experience problems with achieving mobile capability. Jinoo is back, however, and we are well ahead of schedule for our user stories
+We continue to experience problems with achieving mobile capability. Jinoo is back, however, and we are still on schedule for our user stories
