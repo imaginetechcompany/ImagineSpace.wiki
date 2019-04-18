@@ -13,4 +13,5 @@ As Jinoo was not present, Adam decided to work on an objective not initially in 
 ## Blocking Issues:
 We continue to experience problems with achieving mobile capability. Additionally, Jinoo was not present for this scrum.
 
-![](https://user-images.githubusercontent.com/43788078/56223309-7e4fb280-603b-11e9-8a19-c932382be13e.png)
+## User Stories Completed (post-scrum):
+#1 As a creative mind, I need a customizable UI so that I am able to express myself through my page and my information.
