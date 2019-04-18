@@ -16,11 +16,11 @@ Adam will continue with his work on the layout by refining the appearance of the
 
 Adam is experiencing difficulty in achieving mobile capability for the website due to the layout of our tweets.
 
-![](https://user-images.githubusercontent.com/43788078/56222611-590e7480-603a-11e9-8cd7-b89734a4abd0.png)
-
 ## User Stories Completed:
 
 #2 As a visual communicator, I need picture and video sharing capability so that I am better able to connect and relate with other people through a visual medium
 
 #7 As a Luddite, I need an easily accessible aid/help platform so that my questions and uncertainties can be addressed and dealt with
+
+![](https://user-images.githubusercontent.com/43788078/56222611-590e7480-603a-11e9-8cd7-b89734a4abd0.png)
 
