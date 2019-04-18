@@ -15,3 +15,5 @@ We continue to experience problems with achieving mobile capability. Additionall
 
 ## User Stories Completed (post-scrum):
 #1 As a creative mind, I need a customizable UI so that I am able to express myself through my page and my information.
+
+![](https://user-images.githubusercontent.com/43788078/56378650-af66e900-61db-11e9-8aa0-89d0d81a54ac.png)
