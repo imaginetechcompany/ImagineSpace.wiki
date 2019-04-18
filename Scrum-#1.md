@@ -7,7 +7,7 @@
 
 ## Who does what?:
 
-Adam will create a nice background and a table for our tweets within the home page. He will also look to add mobile compatibility. 
+Adam will create a nice background and a table for our tweets within the home page. He will also look to add mobile compatibility. Jinoo will set up our GitHub wiki and look at different things to add via W3Schools to our webpage.
 
 ## User Stories Completed(post-scrum):
 
