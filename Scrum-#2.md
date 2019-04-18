@@ -16,7 +16,7 @@ Adam will continue with his work on the layout by refining the appearance of the
 
 Adam is experiencing difficulty in achieving mobile capability for the website due to the layout of our tweets.
 
-## User Stories Completed:
+## User Stories Completed (post-scrum):
 
 #2 As a visual communicator, I need picture and video sharing capability so that I am better able to connect and relate with other people through a visual medium
 
