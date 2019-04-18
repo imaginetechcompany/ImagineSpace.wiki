@@ -17,3 +17,5 @@ Adam will continue with his work on the layout by refining the appearance of the
 Adam is experiencing difficulty in achieving mobile capability for the website due to the layout of our tweets.
 
 ![](https://user-images.githubusercontent.com/43788078/56222611-590e7480-603a-11e9-8cd7-b89734a4abd0.png)
+
+## User Stories Completed:
