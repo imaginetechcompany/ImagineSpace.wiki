@@ -10,7 +10,7 @@ We were able to make good progress during/since our last scrum. We made signific
 
 ## Who does what?:
 
-Adam will continue with his work on the layout by refining the appearance of the tweets and the overall webpage layout. Jinoo will create the Help/FAQ page.
+Adam will continue with his work on the layout by refining the appearance of the tweets and the overall webpage layout. From there he will look to add picture/video sharing capability. Jinoo will create the Help/FAQ page.
 
 ## Blocking Issues:
 
