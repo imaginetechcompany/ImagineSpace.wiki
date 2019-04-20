@@ -14,3 +14,7 @@ Jinoo will ensure that all of the GitHub entries are updated and make the Help a
 
 ## Blocking Issues:
 We continue to experience problems with achieving mobile capability. Jinoo is back, however, and we are still on schedule for our user stories
+
+## User Stories Completed (post-scrum):
+
+![](https://user-images.githubusercontent.com/43788078/56450237-5b9af380-62f2-11e9-946c-23bcae2137a0.png)
