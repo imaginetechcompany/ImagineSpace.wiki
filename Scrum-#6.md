@@ -1,2 +1,5 @@
 # We were unable to have this scrum due to the Norval Trip.
-However, during the interim (long weekend) we made some improvements to the website and its ease of use and Jinoo has completed the presentation and Github. Adam has gone over both, made edits, added needed parts and done extensive testing. Now, the group will make plans for and rehearse our Sprint Review and Retrospective.
+
+However, during the interim (long weekend) we made some improvements to the website and its ease of use. 
+
+Jinoo has completed the presentation and Github and tried out some minor aesthetic adjustments with the website. Adam completed the about page and was also able to achieve mobile compatibility! Now, the group will make plans for and rehearse our Sprint Review and Retrospective.
