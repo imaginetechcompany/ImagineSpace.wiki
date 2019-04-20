@@ -10,7 +10,7 @@ Since/during the previous scrum, Adam has added a following function to the soci
 As Adam is not present, Jinoo will look to put in a logo and add some more aesthetically pleasing aspects of the code. He will also start our presentation
 
 ## Blocking Issues:
-There was a fire drill during this class, which gave very little time to act on the objectives or do the github. Additionally, Adam was not present for this scrum.
+There was a fire drill during this class, which gave very little time to act on the objectives or do the github. Additionally, Adam was not present for this scrum. We are thinking of moving a few user stories, including private chat and Facebook login to the second sprint.
 
 ## User Stories Completed (post-scrum):
-
+![](https://user-images.githubusercontent.com/43788078/56450257-94d36380-62f2-11e9-85e8-5dea144c00ad.png)
