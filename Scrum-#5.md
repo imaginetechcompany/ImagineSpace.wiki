@@ -4,7 +4,7 @@
 * Starting Google Presentation
 
 ## Progress:
-Since/during the previous scrum, Adam has added a following function to the social media and allows the user to find a user's information (profile pic, username) based on their chosen username. Jinoo has updated the Help & About pages with images. 
+Since/during the previous scrum, Adam has added a following function to the social media and allows the user to find a user's information (profile pic, username) based on their chosen username. Jinoo added images to the Help & FAQ pages
 
 ## Who does what?:
 As Adam is not present, Jinoo will look to put in a logo and add some more aesthetically pleasing aspects of the code. He will also start our presentation
