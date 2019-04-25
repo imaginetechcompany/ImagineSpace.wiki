@@ -3,6 +3,8 @@
 * Aesthetic Improvement
 * Starting Google Presentation
 
+![](https://user-images.githubusercontent.com/43788078/56765390-ed808180-6774-11e9-9f2b-1f7ca07238cc.jpg)
+
 ## Progress:
 Since/during the previous scrum, Adam has added a following function to the social media and allows the user to find a user's information (profile pic, username) based on their chosen username. Jinoo added images to the Help & FAQ pages
 
