@@ -1,1 +1,1 @@
-# iMAGINE tECH
+# IMAGINE TECH
