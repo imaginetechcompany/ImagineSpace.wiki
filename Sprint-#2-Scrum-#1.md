@@ -6,14 +6,17 @@
 
 ## Our Objectives for this Scrum include:
 
-* 
+* Private Chat
+* Change Help and About Page
 
 ![](https://user-images.githubusercontent.com/43788078/57225722-34734000-6fdb-11e9-86f8-788d9c649b76.jpg)
 ## Progress:
 
+Since the Sprint Planning Meeting, Adam has been able to incorporate likes and deleting tweets.
 
 ## Who does what?:
 
+Adam will look to incorporate Private Chat and Jinoo will look to revamp/redo the Help/About Pages
 
 ## Blocking Issues:
 
