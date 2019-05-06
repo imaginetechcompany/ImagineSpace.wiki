@@ -24,8 +24,8 @@ Coming off of a weekend, the team is feeling good and is not currently experienc
 
 ## User Stories Completed (post-scrum):
 
-Delete Tweets
-Private Chat
+#5: Delete Tweets
+#1: Private Chat
 
 
 
