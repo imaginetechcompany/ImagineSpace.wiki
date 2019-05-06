@@ -20,7 +20,10 @@ Adam will look to incorporate Private Chat and Jinoo will look to revamp/redo th
 
 ## Blocking Issues:
 
+Coming off of a weekend, the team is feeling good and is not currently experiencing any blocking issues
+
 ## User Stories Completed (post-scrum):
+
 
 
 ![](https://user-images.githubusercontent.com/43788078/56222611-590e7480-603a-11e9-8cd7-b89734a4abd0.png)
