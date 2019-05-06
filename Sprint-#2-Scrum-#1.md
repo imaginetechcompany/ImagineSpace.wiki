@@ -8,8 +8,7 @@
 
 * 
 
-![](https://user-images.githubusercontent.com/43788078/56221675-b1447700-6038-11e9-9950-c32abc20e22b.jpg)
-
+![](https://user-images.githubusercontent.com/43788078/57225722-34734000-6fdb-11e9-86f8-788d9c649b76.jpg)
 ## Progress:
 
 
