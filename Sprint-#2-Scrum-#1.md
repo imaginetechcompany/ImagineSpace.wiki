@@ -27,5 +27,6 @@ Coming off of a weekend, the team is feeling good and is not currently experienc
 #5: Delete Tweets
 #1: Private Chat
 
-
+## Projected Burndown Chart (post-scrum):
+![](https://user-images.githubusercontent.com/43788078/57229814-fd099100-6fe4-11e9-8a07-c45f6640ac3a.png)
 
