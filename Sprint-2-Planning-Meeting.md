@@ -55,3 +55,5 @@ Delete Tweets
 
 
 ### Our Projected Burndown Chart
+
+https://user-images.githubusercontent.com/43788078/57229741-cf244c80-6fe4-11e9-841c-7b6b9c8772cf.png
