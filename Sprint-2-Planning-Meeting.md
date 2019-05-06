@@ -1,6 +1,8 @@
 # ImagineSpace
 ## By ImagineTech Co.
 
+![](https://user-images.githubusercontent.com/43788078/57224857-9ed6b100-6fd8-11e9-8086-43b7fae9ea62.jpg)
+
 ### Our Roles
 **Product Owner - Adam Manji**
 **Scrum Master - Jinoo Kim**
