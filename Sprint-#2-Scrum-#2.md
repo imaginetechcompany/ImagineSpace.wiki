@@ -7,26 +7,22 @@
 ## Our Objectives for this Scrum include:
 
 * New User Tutorial
-* 
+* Complete the Rewards System
 
 picture
 ## Progress:
 
-Since our last scrum, Adam has added a brand new points feature
+Since our last scrum, Adam has started progress on a points/rewards system which tracks your user progress on our website. Jinoo has started a New User Tutorial.
 
 ## Who does what?:
 
-Adam will look to incorporate Private Chat and Jinoo will look to revamp/redo the Help/About Pages
-
+We will both look to continue on our previous progress: Jinoo will work on the New User Tutorial and Adam will work on the points system.
 ## Blocking Issues:
 
-Coming off of a weekend, the team is feeling good and is not currently experiencing any blocking issues
+Despite a busy week with a lot of tests, we have not experienced much slowing in progress and continue to be well on our way to completing all our user stories
 
 ## User Stories Completed (post-scrum):
 
-#5: Delete Tweets
-#1: Private Chat
 
 ## Projected Burndown Chart (post-scrum):
-![](https://user-images.githubusercontent.com/43788078/57229814-fd099100-6fe4-11e9-8a07-c45f6640ac3a.png)
 
