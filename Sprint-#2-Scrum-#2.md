@@ -9,7 +9,7 @@
 * New User Tutorial
 * Complete the Rewards System
 
-picture
+![](https://user-images.githubusercontent.com/43788078/57398797-dd699880-719d-11e9-86fe-4b7e6fbafbaa.jpg)
 ## Progress:
 
 Since our last scrum, Adam has started progress on a points/rewards system which tracks your user progress on our website. Jinoo has started a New User Tutorial.
