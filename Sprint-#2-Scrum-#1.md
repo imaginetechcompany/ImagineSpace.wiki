@@ -25,6 +25,7 @@ Coming off of a weekend, the team is feeling good and is not currently experienc
 ## User Stories Completed (post-scrum):
 
 #5: Delete Tweets
+
 #1: Private Chat
 
 ## Projected Burndown Chart (post-scrum):
