@@ -1,18 +1,18 @@
 # Quote of The Day
 
-“Never limit yourself because of others’ limited imagination; never limit others because of your own limited imagination."
+“The harder you work for something, the greater you'll feel when you achieve it."
 
 ![](https://user-images.githubusercontent.com/43788078/56829377-8d9be080-6831-11e9-8cd2-d873e77692a4.png)
 
 ## Our Objectives for this Scrum include:
 
-* Private Chat
-* Change Help and About Page
+* New User Tutorial
+* 
 
-![](https://user-images.githubusercontent.com/43788078/57225722-34734000-6fdb-11e9-86f8-788d9c649b76.jpg)
+picture
 ## Progress:
 
-Since the Sprint Planning Meeting, Adam has been able to incorporate likes and deleting tweets.
+Since our last scrum, Adam has added a brand new points feature
 
 ## Who does what?:
 
