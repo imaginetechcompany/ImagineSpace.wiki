@@ -9,8 +9,7 @@
 * Private Messaging User Tutorial
 * Chronological tweeting order
 
-https://user-images.githubusercontent.com/43788078/57808770-12dc2c00-7732-11e9-80cf-6018499ffb7e.jpg
-## Progress:
+![](https://user-images.githubusercontent.com/43788078/57808770-12dc2c00-7732-11e9-80cf-6018499ffb7e.jpg)## Progress:
 
 Adam has continued progress on private messaging and different features for each tweet. Jinoo has completed two of the four User Tutorials.
 
