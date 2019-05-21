@@ -23,4 +23,4 @@ New User Tutorial
 
 ## Projected Burndown Chart (post-scrum):
 
-![](https://user-images.githubusercontent.com/43788078/58122979-c9c82400-7bd8-11e9-9bb3-2b83da14ea20.png)
+![](https://user-images.githubusercontent.com/43788078/58123419-c1241d80-7bd9-11e9-8115-cd70718765d0.png)
