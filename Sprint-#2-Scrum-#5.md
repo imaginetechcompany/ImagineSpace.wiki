@@ -3,7 +3,7 @@
 * Recreate Firebase data
 * Find alternative methods
 * Update Wiki
-* 
+
 ![](https://user-images.githubusercontent.com/43788078/58121083-8f5c8800-7bd4-11e9-8405-0bc78fa7e932.JPG)
 ## Progress:
 
