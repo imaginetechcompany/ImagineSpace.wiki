@@ -1,17 +1,13 @@
-# Quote of The Day
-
-
-
 ## Our Objectives for this Scrum include:
 
-* Finish and Implement the user tutorials
-* Save/Bookmark Tweets
+* Recreate Firebase data
+* Find alternative methods
+* Update Wiki
 
 ![](https://user-images.githubusercontent.com/43788078/58121083-8f5c8800-7bd4-11e9-8405-0bc78fa7e932.JPG)
 ## Progress:
 
-Adam has made minor adjustments to our website's usability and during the last scrum, he put our tweets in chronological order. Jinoo has completed almost all the User Tutorials and updated the wiki and organized the repo.
-
+This past weekend our Firebase data
 ## Who does what?:
 
 Adam will complete the Save/Bookmark tweet user story and Jinoo will finish off and add to the website all the user stories.
