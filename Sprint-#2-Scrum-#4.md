@@ -24,7 +24,7 @@ Adam will complete the Save/Bookmark tweet user story and Jinoo will finish off 
 Jinoo will be away this weekend at a regatta, but he will still be able to work on the website, just with reduced productivity.
 
 ## User Stories Completed (post-scrum):
-
+Save/Bookmark Tweets
 
 ## Projected Burndown Chart (post-scrum):
-
+![](https://user-images.githubusercontent.com/43788078/58122979-c9c82400-7bd8-11e9-9bb3-2b83da14ea20.png)
