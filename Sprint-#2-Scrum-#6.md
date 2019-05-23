@@ -1,8 +1,7 @@
 ## Our Objectives for this Scrum include:
 
+![](https://user-images.githubusercontent.com/43788078/58265247-4c71f000-7d4d-11e9-93b7-cfc804311b5b.JPG)
 
-
-![](https://user-images.githubusercontent.com/43788078/58121083-8f5c8800-7bd4-11e9-8405-0bc78fa7e932.JPG)
 ## Progress:
 
 During and since the last scrum, we have been able to recreate our database and are now being more cautious with our downloads and storage, in order to not run out of bandwidth again. Adam has also added the new follower(s) function which allows you to see your new followers. Jinoo has implemented the user tutorials.
