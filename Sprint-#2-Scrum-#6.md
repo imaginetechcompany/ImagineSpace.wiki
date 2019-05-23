@@ -1,4 +1,7 @@
 ## Our Objectives for this Scrum include:
+* Add integrating features to the homepage for tutorials
+* Start demo prep
+* Add CSS elements
 
 ![](https://user-images.githubusercontent.com/43788078/58265247-4c71f000-7d4d-11e9-93b7-cfc804311b5b.JPG)
 
