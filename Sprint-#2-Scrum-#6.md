@@ -23,3 +23,4 @@ ALL COMPLETED
 
 ## Projected Burndown Chart (post-scrum):
 
+![](https://user-images.githubusercontent.com/43788078/58123419-c1241d80-7bd9-11e9-8115-cd70718765d0.png)
